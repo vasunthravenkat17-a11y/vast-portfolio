@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉLAN | Fashion Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f7f4ef;color:#24211e}
+header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;background:#fff}
+.logo{font-size:27px;letter-spacing:5px;font-weight:bold}
+nav a{margin-left:25px;text-decoration:none;color:#24211e;font-size:14px}
+.hero{min-height:520px;padding:100px 9%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.65),transparent),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400') center/cover;color:white}
+.hero h1{font-size:clamp(42px,7vw,75px);max-width:600px;margin:18px 0}
+.hero p{letter-spacing:3px}
+.btn{display:inline-block;margin-top:25px;padding:15px 30px;background:#c49a65;color:white;text-decoration:none;border:0;cursor:pointer}
+section{padding:75px 8%;text-align:center}
+section h2{font-size:35px;margin-bottom:15px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.product{background:white;padding-bottom:22px}
+.product img{width:100%;height:330px;object-fit:cover}
+.product h3{margin:18px 0 8px}
+.product p{color:#9b754c}
+.about{background:#292521;color:white;line-height:1.8}
+.newsletter{background:#e9dfd2}
+.newsletter input{padding:14px;width:min(300px,60%);border:1px solid #ccc}
+footer{background:#171513;color:white;padding:30px;text-align:center}
+@media(max-width:700px){
+ header{flex-direction:column;gap:18px}
+ nav a{margin:0 8px}
+ .hero{min-height:420px}
+ .products{grid-template-columns:1fr}
+ .product img{height:400px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ÉLAN.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<p>THE NEW SEASON COLLECTION</p>
+<h1>Style That Speaks For You.</h1>
+<p>Discover timeless fashion and modern elegance.</p>
+<a href="#collection" class="btn">EXPLORE COLLECTION</a>
+</div>
+</div>
+
+<section id="collection">
+<h2>Featured Collection</h2>
+<p>Explore our latest fashion picks.</p>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Fashion outfit">
+<h3>Elegant Wear</h3><p>₹1,499</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700" alt="Modern fashion">
+<h3>Modern Style</h3><p>₹1,899</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Fashion collection">
+<h3>Classic Collection</h3><p>₹2,199</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>Our Style Story</h2>
+<p>ÉLAN celebrates individuality through timeless designs, effortless style and modern fashion inspiration.</p>
+</section>
+
+<section class="newsletter" id="contact">
+<h2>Join Our Style Club</h2>
+<p>Get updates about our latest collections.</p>
+<form id="newsletterForm">
+<input type="email" placeholder="Enter your email" required>
+<button class="btn">Subscribe</button>
+</form>
+<p id="message"></p>
+</section>
+
+<footer>© 2026 ÉLAN Fashion. Demo Website.</footer>
+
+<script>
+document.getElementById("newsletterForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent="Thank you for subscribing to our demo!";
+this.reset();
+});
+</script>
+</body>
+</html>
