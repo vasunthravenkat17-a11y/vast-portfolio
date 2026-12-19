@@ -412,3 +412,19 @@ section:not(#home).show {
     background: #fff;
     transform: translateY(-3px);
 }
+.demo-btn {
+    display: inline-block;
+    background: #00d9ed;
+    color: #000 !important;
+    padding: 14px 28px;
+    margin-top: 15px;
+    border-radius: 9px;
+    text-decoration: none !important;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.demo-btn:hover {
+    background: #00b8cc;
+    transform: translateY(-3px);
+}
