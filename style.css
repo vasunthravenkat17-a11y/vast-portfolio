@@ -520,3 +520,50 @@ footer {
     line-height: 2;
     color: #d0c6e2;
 }
+
+/* PREMIUM SERVICES SECTION */
+
+#services {
+    background: #0b081c;
+}
+
+#services .section-title {
+    font-size: 45px;
+}
+
+.service-container {
+    gap: 30px;
+}
+
+.service-card {
+    min-height: 260px;
+    padding: 35px;
+    background: linear-gradient(145deg, #21113c, #110b25);
+    border: 1px solid #48246e;
+    border-radius: 22px;
+    transition: all .4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    border-color: #d02fff;
+    box-shadow: 0 0 35px rgba(180, 40, 255, .3);
+}
+
+.service-icon {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-size: 23px;
+    background: linear-gradient(90deg, #a34aff, #f044d5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.service-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
