@@ -481,3 +481,42 @@ footer {
     }
 }
 
+/* PREMIUM ABOUT SECTION */
+
+#about {
+    background: linear-gradient(135deg, #0b081c, #170b2d);
+}
+
+#about .section-title {
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+.about-container {
+    max-width: 950px;
+    padding: 55px;
+    background: linear-gradient(145deg, #21113c, #100c22);
+    border: 1px solid #913cff;
+    border-radius: 25px;
+    box-shadow: 0 0 35px rgba(145, 60, 255, 0.18);
+    transition: .4s;
+}
+
+.about-container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 45px rgba(190, 45, 255, 0.3);
+}
+
+.about-content h3 {
+    font-size: 30px;
+    background: linear-gradient(90deg, #a34aff, #f044d5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 2;
+    color: #d0c6e2;
+}
